@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Consolas&color=%2300FF00&backgroundColor=%23000000&&size=25&center=true&vCenter=true&width=600&height=100&lines=I'm+Full+Stack+Software+Developer;Systems+and+Computing+Engineer;"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Consolas&color=%2300FF00&backgroundColor=%23000000&&size=22&center=true&vCenter=true&width=700&height=100&lines=Frontend+Developer+%7C+Vue+3+%2B+TypeScript;Clean+Architecture+%7C+Azure+DevOps;Desarrollo+asistido+por+IA+(Claude+Code)"></a>
 </p>
 
 <div align="center">
@@ -15,15 +15,16 @@
 <h2>&lt;about-me/&gt;</h2>
 <p>
    - 🏠 I'm from Pereira, Colombia <br/>
-   - 👾 I'm a Software Developer with 3 years of experience! <br/>
-   - 💯 I specialize in fusing technology and creativity to drive innovative software solutions. I like creating exceptional experiences in products that transform people's interaction with the world in this digital age. 🤘
+   - 👾 Software Developer with 6 years of experience, specialized in Frontend (Vue 3, TypeScript, Clean Architecture) <br/>
+   - 💯 I own frontend modules end-to-end on large-scale systems: architecture decisions, code standards, and delivery from user story to QA. 🤘
 </p>
 
 <h2>&lt;work/&gt;</h2>
 <p>
-   - 👷 I’m currently working on Panthera! <br/>
-   - 💻 I currently work as a Full Stack web developer at Panthera, working with technologies such as JavaScript, Vue.js, PHP, Laravel, MySQL and Docker mainly. <br/>
-   - 💡 Some projects I have contributed to here! ⬇️ <br/>
+   - 👷 I'm currently working at LinkTIC as a Frontend Developer! <br/>
+   - 💻 I work with Vue 3, TypeScript, Pinia and Clean Architecture, co-leading technical decisions for my team's modules on a large-scale financial platform, backed by Azure DevOps for the whole delivery flow. <br/>
+   - 🤖 Part of my daily workflow is AI-assisted development (agentic coding) with Claude Code, including custom automation tooling over Azure DevOps. <br/>
+   - 💡 Previously, Full Stack Developer at Pantherahub, contributing to: ⬇️ <br/>
     🔜 <a href="https://pantherahub.com/">pantherahub.com</a> <br/>
     🔜 <a href="https://accedotechnologies.com/">accedotechnologies.com</a> <br/>
     🔜 <a href="https://levelylms.com/">levelylms.com</a> <br/>
@@ -33,9 +34,9 @@
 
 <h2>&lt;education-and-learning/&gt;</h2>
 <p>
-   - 👨‍🎓 I studied at the Universidad Tecnológica de Pereira Systems and computing engineering <br/>
-   - 🌱 I’m currently learning React.js, Machine learning with Python, AWS and english language level A2! <br/>
-   - 😎 I have developed different software projects at the university and my own projects that have contributed to my professional growth, such as web applications, IoT, video games, research and management of software projects, some of them implemented with technologies such as C++, Java, Python, React .js, PostgreSQL, Docker, Git, among others. <br/>
+   - 👨‍🎓 Systems and Computing Engineer, Universidad Tecnológica de Pereira <br/>
+   - 🌱 Currently learning React.js, Machine Learning with Python, and AWS <br/>
+   - 😎 I've built software across web apps, IoT, video games, and research projects — C++, Java, Python, React.js, PostgreSQL, Docker, Git, among others. <br/>
    - 💡 You can find some of them here! ⬇️
  </p>
 
@@ -43,9 +44,12 @@
 
 <h3>public function main()</h3>
 
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) 
 ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) 
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Pinia](https://img.shields.io/badge/pinia-%23FFD859.svg?style=for-the-badge&logo=pinia&logoColor=black)
+![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82)
+![Azure DevOps](https://img.shields.io/badge/azure%20devops-%230078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
@@ -65,7 +69,6 @@
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
@@ -115,6 +118,6 @@
  
 <h2> &lt;Connect with me/&gt; </h2>
 &emsp;
-<a href="https://www.linkedin.com/in/alejandro-obando-1574a2207/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/john-obando-1574a2207/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &emsp;
 <a href="mailto:alejoobando.gil@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
