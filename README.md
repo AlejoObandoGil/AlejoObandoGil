@@ -16,19 +16,15 @@
 <p>
    - 🏠 I'm from Pereira, Colombia <br/>
    - 👾 Frontend Developer with 6 years of experience, specialized in Vue 3, TypeScript and Clean Architecture <br/>
-   - 🧠 I own frontend modules end-to-end: architecture decisions, code standards, and delivery from user story to QA <br/>
    - 💯 I like turning messy, duplicated code into systems that scale — and using AI agents to work smarter, not just faster. 🤘
 </p>
 
 <h2>&lt;work/&gt;</h2>
 <p>
-   - 👷 Currently Frontend Developer at <strong>LinkTIC</strong>, co-leading technical decisions for a squad on a large-scale financial platform. <br/>
-   - 🏗️ I define Clean Architecture (domain/infrastructure/presentation) for the modules I own, with dual mappers (domain entity ↔ API DTO) and dependency injection. <br/>
-   - 🧩 Led the consolidation of 10+ duplicated monolithic forms into shared, config-driven components, using a canonical field dictionary to fix naming/type inconsistencies across roles. <br/>
-   - 🤖 Built in-house automation tooling over Azure DevOps (bug triage, QA delivery comments, PR review) powered by AI agents (Claude Code) — part of my daily agentic coding workflow. <br/>
-   - 📋 Planned and estimated a 58-story backlog (272h, 8 phases) with my team, mapping blocking dependencies and parallelization. <br/>
-   - 🔐 Diagnosed and patched a critical dependency vulnerability that was blocking our CI pipeline. <br/>
-   - 💼 Previously, Full Stack Developer at Pantherahub (Vue.js, PHP/Laravel, MySQL) across educational, membership, and video-streaming platforms.
+   - 👷 Frontend Developer at <strong>LinkTIC</strong>, building on a large-scale financial platform <br/>
+   - 🛠️ Stack: Vue 3, TypeScript, Pinia, Clean Architecture, Azure DevOps <br/>
+   - 🤖 Daily driver: AI-assisted development (Claude Code / agentic coding) <br/>
+   - 💼 Previously Full Stack Developer at Pantherahub (Vue.js, PHP/Laravel, MySQL)
 </p>
 
 <h2>&lt;certifications/&gt;</h2>
@@ -45,6 +41,16 @@
    - 😎 I've built software across web apps, IoT, video games, and research projects — C++, Java, Python, React.js, PostgreSQL, Docker, Git, among others. <br/>
    - 💡 You can find some of them here! ⬇️
  </p>
+
+<h2>&lt;projects/&gt;</h2>
+<p>
+   - 🤖 <a href="https://github.com/AlejoObandoGil/chatbot-ai-nextjs">chatbot-ai-nextjs</a> + <a href="https://github.com/AlejoObandoGil/chatbot-ai-api">chatbot-ai-api</a> — AI chatbot, Next.js frontend + API backend <br/>
+   - 🎮 <a href="https://github.com/AlejoObandoGil/pc-gamer-top">pc-gamer-top</a> — Ranking de componentes y configuraciones para PC gaming <br/>
+   - 💬 <a href="https://github.com/AlejoObandoGil/webchat-python-socketIO">webchat-python-socketIO</a> — Chat en tiempo real con Flask + Socket.IO <br/>
+   - 🧮 <a href="https://github.com/AlejoObandoGil/creditSimulator">creditSimulator</a> — Simulador de crédito a tasa fija <br/>
+   - 🕹️ <a href="https://github.com/AlejoObandoGil/videojuego-python-pygame">videojuego-python-pygame</a> — Videojuego 2D de plataformas con Pygame <br/>
+   - 🌐 <a href="https://github.com/AlejoObandoGil/proyecto_napster">proyecto_napster</a> — Simulador P2P de distribución de archivos con RPC
+</p>
 
 <h2>&lt;skills/&gt;</h2>
 
