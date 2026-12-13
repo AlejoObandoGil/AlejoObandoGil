@@ -44,8 +44,10 @@
 
 <h2>&lt;projects/&gt;</h2>
 <p>
-   - 🤖 <a href="https://github.com/AlejoObandoGil/chatbot-ai-nextjs">chatbot-ai-nextjs</a> + <a href="https://github.com/AlejoObandoGil/chatbot-ai-api">chatbot-ai-api</a> — AI chatbot, Next.js frontend + API backend <br/>
+   - 💰 <a href="https://github.com/AlejoObandoGil/expense-manager">expense-manager</a> — Personal finance tracker, Next.js + Clean Architecture (domain/infrastructure/presentation) <br/>
+   - 🏋️ <a href="https://github.com/AlejoObandoGil/plAI-hard">plAI-hard</a> + <a href="https://github.com/AlejoObandoGil/plAI-hard-python-scripts">plAI-hard-python-scripts</a> — Gym training app (Vue 3 + TypeScript + Tailwind) with Python scripts that scrape and load exercise data <br/>
    - 🎮 <a href="https://github.com/AlejoObandoGil/pc-gamer-top">pc-gamer-top</a> — Ranking de componentes y configuraciones para PC gaming <br/>
+   - 🤖 <a href="https://github.com/AlejoObandoGil/chatbot-ai-nextjs">chatbot-ai-nextjs</a> + <a href="https://github.com/AlejoObandoGil/chatbot-ai-api">chatbot-ai-api</a> — AI chatbot, Next.js frontend + API backend <br/>
    - 💬 <a href="https://github.com/AlejoObandoGil/webchat-python-socketIO">webchat-python-socketIO</a> — Chat en tiempo real con Flask + Socket.IO <br/>
    - 🧮 <a href="https://github.com/AlejoObandoGil/creditSimulator">creditSimulator</a> — Simulador de crédito a tasa fija <br/>
    - 🕹️ <a href="https://github.com/AlejoObandoGil/videojuego-python-pygame">videojuego-python-pygame</a> — Videojuego 2D de plataformas con Pygame <br/>
