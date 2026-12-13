@@ -15,21 +15,27 @@
 <h2>&lt;about-me/&gt;</h2>
 <p>
    - 🏠 I'm from Pereira, Colombia <br/>
-   - 👾 Software Developer with 6 years of experience, specialized in Frontend (Vue 3, TypeScript, Clean Architecture) <br/>
-   - 💯 I own frontend modules end-to-end on large-scale systems: architecture decisions, code standards, and delivery from user story to QA. 🤘
+   - 👾 Frontend Developer with 6 years of experience, specialized in Vue 3, TypeScript and Clean Architecture <br/>
+   - 🧠 I own frontend modules end-to-end: architecture decisions, code standards, and delivery from user story to QA <br/>
+   - 💯 I like turning messy, duplicated code into systems that scale — and using AI agents to work smarter, not just faster. 🤘
 </p>
 
 <h2>&lt;work/&gt;</h2>
 <p>
-   - 👷 I'm currently working at LinkTIC as a Frontend Developer! <br/>
-   - 💻 I work with Vue 3, TypeScript, Pinia and Clean Architecture, co-leading technical decisions for my team's modules on a large-scale financial platform, backed by Azure DevOps for the whole delivery flow. <br/>
-   - 🤖 Part of my daily workflow is AI-assisted development (agentic coding) with Claude Code, including custom automation tooling over Azure DevOps. <br/>
-   - 💡 Previously, Full Stack Developer at Pantherahub, contributing to: ⬇️ <br/>
-    🔜 <a href="https://pantherahub.com/">pantherahub.com</a> <br/>
-    🔜 <a href="https://accedotechnologies.com/">accedotechnologies.com</a> <br/>
-    🔜 <a href="https://levelylms.com/">levelylms.com</a> <br/>
-    🔜 <a href="https://tutrok.com/">tutrok.com</a> <br/>
-    🔜 <a href="https://alltruismo.com/">alltruismo.com</a> <br/>
+   - 👷 Currently Frontend Developer at <strong>LinkTIC</strong>, co-leading technical decisions for a squad on a large-scale financial platform. <br/>
+   - 🏗️ I define Clean Architecture (domain/infrastructure/presentation) for the modules I own, with dual mappers (domain entity ↔ API DTO) and dependency injection. <br/>
+   - 🧩 Led the consolidation of 10+ duplicated monolithic forms into shared, config-driven components, using a canonical field dictionary to fix naming/type inconsistencies across roles. <br/>
+   - 🤖 Built in-house automation tooling over Azure DevOps (bug triage, QA delivery comments, PR review) powered by AI agents (Claude Code) — part of my daily agentic coding workflow. <br/>
+   - 📋 Planned and estimated a 58-story backlog (272h, 8 phases) with my team, mapping blocking dependencies and parallelization. <br/>
+   - 🔐 Diagnosed and patched a critical dependency vulnerability that was blocking our CI pipeline. <br/>
+   - 💼 Previously, Full Stack Developer at Pantherahub (Vue.js, PHP/Laravel, MySQL) across educational, membership, and video-streaming platforms.
+</p>
+
+<h2>&lt;certifications/&gt;</h2>
+<p>
+   - 🤖 AI for developers (Platzi): Claude Code for Programmers, Claude AI, AI Tools for Developers, Windsurf AI <br/>
+   - 🧑‍🤝‍🧑 Leadership (Platzi): Leadership for Work Teams, Engineering Management <br/>
+   - 🏛️ Architecture (Platzi): Frontend Frameworks & Architectures — Case Studies
 </p>
 
 <h2>&lt;education-and-learning/&gt;</h2>
